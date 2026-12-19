@@ -35,7 +35,7 @@ LUFFY/
 │   └── ...
 ├── data/                  # Training data and scripts
 ├── eval_scripts/          # Evaluation utilities
-├── exp_scripts/          # Experiment scripts
+├── exp_scripts/           # Experiment scripts
 └── README.md              # This file
 ```
 
@@ -278,3 +278,4 @@ LUFFY/
 2. Implement the functionality
 3. Test your implementation
 4. Update this README when TODOs are completed
+
